@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Reports (keep gitkeep)
+reports/*.md
+!reports/.gitkeep
+
+# Data (keep gitkeep)
+data/*
+!data/.gitkeep
+
